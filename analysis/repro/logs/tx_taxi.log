@@ -1,0 +1,6 @@
+tracker alone, test half: coverage 89.8%, by 3h block 20.0 18.5 10.8  5.3  4.9  5.4  6.3 10.0 | ratio 4.12x, swing 15.1 pts | dow ratio 1.46x
+per-block multipliers (train): [1.44 1.45 1.01 0.73 0.68 0.69 0.76 0.96]
+schedule+tracker, test half: coverage 89.9%, by block  8.2  8.4 11.6 11.5 11.0 10.9 10.2  9.3 | ratio 1.43x, swing 3.5 pts | dow ratio 1.46x
+pure schedule (fixed train width x block mult), test: coverage 82.5%, ratio 1.23x, swing 3.6 pts
+matched 90% coverage: tracker swing 14.9 pts (x1.00); schedule+tracker 3.4 (x1.01); pure schedule 6.9 (x1.39)
+TX-1 PASS  TX-2 PASS  TX-3 PASS  TX-4 PASS

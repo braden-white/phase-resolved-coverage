@@ -1,0 +1,15 @@
+COVID cases: fitted a=0.35, omega=0.314
+  h=1: scale cycle eps=0.30, f q*=0.252, full-leak swing=14.9 pts, observed 12.4 pts, leak fraction 0.83, |H_h| from fit 0.97
+  h=2: scale cycle eps=0.42, f q*=0.257, full-leak swing=21.7 pts, observed 18.0 pts, leak fraction 0.83, |H_h| from fit 1.19
+  h=3: scale cycle eps=0.46, f q*=0.298, full-leak swing=27.6 pts, observed 20.3 pts, leak fraction 0.73, |H_h| from fit 1.39
+  h=4: scale cycle eps=0.39, f q*=0.338, full-leak swing=26.6 pts, observed 20.7 pts, leak fraction 0.78, |H_h| from fit 1.55
+COVID deaths: fitted a=0.14, omega=0.785
+  h=1: scale cycle eps=0.11, f q*=0.500, full-leak swing=10.9 pts, observed  3.9 pts, leak fraction 0.36, |H_h| from fit 1.17
+  h=2: scale cycle eps=0.10, f q*=0.499, full-leak swing=10.4 pts, observed  3.3 pts, leak fraction 0.32, |H_h| from fit 1.19
+  h=3: scale cycle eps=0.10, f q*=0.512, full-leak swing= 9.9 pts, observed  3.6 pts, leak fraction 0.37, |H_h| from fit 1.12
+  h=4: scale cycle eps=0.12, f q*=0.479, full-leak swing=11.0 pts, observed  2.9 pts, leak fraction 0.26, |H_h| from fit 0.98
+flu hosp: fitted a=0.44, omega=0.224
+  h=1: scale cycle eps=0.33, f q*=0.451, full-leak swing=29.6 pts, observed 17.3 pts, leak fraction 0.58, |H_h| from fit 0.68
+  h=2: scale cycle eps=0.51, f q*=0.517, full-leak swing=52.7 pts, observed 23.5 pts, leak fraction 0.45, |H_h| from fit 0.88
+  h=3: scale cycle eps=0.59, f q*=0.540, full-leak swing=63.3 pts, observed 28.7 pts, leak fraction 0.45, |H_h| from fit 1.06
+  h=4: scale cycle eps=0.66, f q*=0.609, full-leak swing=81.0 pts, observed 31.9 pts, leak fraction 0.39, |H_h| from fit 1.24

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Phase-Resolved Coverage of Calibrated Forecasters"
+authors:
+  - family-names: White
+    given-names: Braden
+date-released: 2026-11-30
+version: 0.1.0-draft
+repository-code: "https://github.com/braden-white/phase-resolved-coverage"
+url: "https://github.com/braden-white/phase-resolved-coverage"
+license: MIT
+abstract: >-
+  Online calibration guarantees that a forecaster's prediction intervals achieve
+  their nominal coverage in the long run, for any sequence of outcomes. This work
+  shows when the misses occur: in phase with whatever cycles the forecaster cannot
+  follow, by an amount given by a one-parameter transfer function in the update
+  rate. On the COVID-19 and FluSight Forecast Hub ensembles (56 jurisdictions,
+  2020-2026), 95% intervals missed 5-8% of the time while epidemics declined and
+  20-38% while they grew, the swing rising with horizon. A per-phase width
+  multiplier learned on one season removed 60-96% of the swing in later seasons;
+  reactive conformal trackers at matched coverage did not. All predictions were
+  pre-registered with kill criteria; nine of twenty-one failed and are reported.
+keywords:
+  - calibration
+  - conformal prediction
+  - forecast evaluation
+  - epidemic forecasting
+  - time series
+  - control theory
+  - preregistration
+  - reproducible research

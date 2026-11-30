@@ -1,0 +1,3 @@
+SHA-256 of the sealed pre-registration files as written (before any data contact):
+3aa731fcba39c1992b4d2fac882ab5e487a74bbcbf57d5ebafe2b76b64121c00  prereg-F1-forecast-hub.md   (sealed 2026-11-03; reproduced in full)
+219fcc1adb3c9e20c79df0458e55884d7bfd39733b4b40a4911717982030824f  prereg-R2.md                (sealed 2026-11-05 with addenda; excerpt published here, full file to follow with the companion manuscript)

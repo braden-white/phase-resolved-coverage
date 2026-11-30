@@ -1,0 +1,34 @@
+==========================================================================================
+F1-A: 95% PI miss rate, strong-growth vs strong-decline, by horizon (states pooled)
+  case  h=1: n=  7543  strong decline:   4.5%  mild decline:   4.1%  mild growth:   6.2%  strong growth:  30.1%  | growth-decline = +25.5 pts [90% +23.8,+27.5]  OK
+  case  h=2: n=  7543  strong decline:   7.5%  mild decline:   2.7%  mild growth:   3.5%  strong growth:  41.7%  | growth-decline = +34.2 pts [90% +32.8,+35.8]  OK
+  case  h=3: n=  7543  strong decline:  10.3%  mild decline:   2.7%  mild growth:   5.6%  strong growth:  50.1%  | growth-decline = +39.8 pts [90% +37.5,+42.1]  OK
+  case  h=4: n=  7543  strong decline:  12.9%  mild decline:   3.4%  mild growth:   8.9%  strong growth:  54.7%  | growth-decline = +41.8 pts [90% +39.9,+44.3]  OK
+  death h=1: n=  8016  strong decline:   8.2%  mild decline:   4.7%  mild growth:   6.8%  strong growth:  20.1%  | growth-decline = +11.9 pts [90% +10.0,+14.1]  OK
+  death h=2: n=  7962  strong decline:   8.7%  mild decline:   2.5%  mild growth:   4.6%  strong growth:  19.7%  | growth-decline = +11.0 pts [90% +8.8,+13.1]  OK
+  death h=3: n=  7908  strong decline:   8.0%  mild decline:   2.3%  mild growth:   5.1%  strong growth:  20.1%  | growth-decline = +12.1 pts [90% +9.8,+14.2]  OK
+  death h=4: n=  7852  strong decline:   6.9%  mild decline:   2.7%  mild growth:   5.1%  strong growth:  21.2%  | growth-decline = +14.3 pts [90% +11.9,+16.7]  OK
+  F1-A: PASS {'case': np.True_, 'death': np.True_}
+==========================================================================================
+F1-B: phase swing of 95% miss rate by horizon (max-min over 4 bins)
+  case : h=1: 26.0 pts  h=2: 39.0 pts  h=3: 47.4 pts  h=4: 51.3 pts  | aggregate 95% coverage by h: 88.7% 86.2% 82.9% 80.0%
+  death: h=1: 15.4 pts  h=2: 17.2 pts  h=3: 17.8 pts  h=4: 18.5 pts  | aggregate 95% coverage by h: 90.0% 91.1% 91.1% 90.9%
+  F1-B: PASS {'case': np.True_, 'death': np.True_}
+==========================================================================================
+F1-C: scheduled width multiplier learned on train (<2022), applied on test (>=2022), cases, h=1 and h=4
+  cases h=1: multipliers by phase [0.96, 0.94, 1.09, 2.71]
+     test unadjusted:   5.3%   4.0%   6.0%  26.3%  swing 22.3 pts, coverage 90.4%
+     test scheduled :   7.1%   4.9%   5.3%   8.2%  swing  3.3 pts, coverage 93.7%  | swing reduction 85%  coverage toward nominal: True
+  cases h=4: multipliers by phase [1.22, 0.95, 1.64, 8.78]
+     test unadjusted:  10.2%   2.8%   4.8%  27.1%  swing 24.3 pts, coverage 90.2%
+     test scheduled :   4.0%   3.8%   1.8%   1.5%  swing  2.5 pts, coverage 97.0%  | swing reduction 90%  coverage toward nominal: True
+  F1-C: PASS
+==========================================================================================
+F1-D: long-run-variance ratio of the national h=1 95% miss sequence (identity -> 0, iid -> 1, clustering -> >1)
+  national deaths h=1: n=144 weeks, miss rate 4.2%, LRV ratio 1.70 [90% 0.43,1.84]  -> KILL
+==========================================================================================
+SUPPLEMENT (not pre-registered): F1-C with phase known at FORECAST time (growth at forecast_date), the deployable version
+  case  h=1: multipliers [1.04, 1.24, 1.59, 2.17] | test by forecast-time phase: unadjusted  9.2%  5.5%  7.4% 16.9% (swing 11.4, cov 90.4%) -> scheduled  8.0%  2.6%  2.2%  4.6% (swing 5.7, cov 95.5%)  reduction 50%
+  case  h=4: multipliers [3.93, 4.27, 4.85, 6.38] | test by forecast-time phase: unadjusted  5.4%  7.0%  8.8% 19.2% (swing 13.8, cov 90.2%) -> scheduled  0.9%  0.0%  0.5%  0.8% (swing 0.9, cov 99.5%)  reduction 94%
+  death h=1: multipliers [1.38, 1.19, 1.28, 1.49] | test by forecast-time phase: unadjusted 10.9%  7.0%  7.1% 10.4% (swing 4.0, cov 91.0%) -> scheduled  5.1%  3.0%  4.4%  4.0% (swing 2.1, cov 95.8%)  reduction 46%
+  death h=4: multipliers [1.18, 1.38, 1.67, 1.82] | test by forecast-time phase: unadjusted  6.4%  4.1%  4.5%  5.2% (swing 2.3, cov 94.8%) -> scheduled  4.6%  1.1%  1.2%  1.1% (swing 3.5, cov 97.9%)  reduction -54%

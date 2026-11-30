@@ -1,0 +1,4 @@
+COVID cases: swings h=1..4 [12.4 18.  20.3 20.7] pts | ACF zero-crossing 5 wk -> period 20 wk, omega 0.314/wk | fit a = 0.350, K = 14.0, R^2 = 0.891 | fitted [13.6 16.7 19.4 21.7] | increments [5.5 2.3 0.4] concave: True | tracker lag L = 7.5 wk
+COVID deaths: swings h=1..4 [3.9 3.3 3.6 2.9] pts | ACF zero-crossing 2 wk -> period 8 wk, omega 0.785/wk | fit a = 0.141, K = 3.1, R^2 = 0.566 | fitted [3.6 3.7 3.5 3. ] | increments [-0.6  0.3 -0.7] concave: False | tracker lag L = 1.7 wk
+flu hosp: swings h=1..4 [17.3 23.5 28.7 31.9] pts | ACF zero-crossing 7 wk -> period 28 wk, omega 0.224/wk | fit a = 0.442, K = 26.3, R^2 = 0.987 | fitted [17.9 23.  28.  32.5] | increments [6.3 5.2 3.1] concave: True | tracker lag L = 11.8 wk
+L-1 KILL   L-2 KILL

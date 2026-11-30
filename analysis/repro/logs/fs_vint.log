@@ -1,0 +1,22 @@
+FS-V: 13305 state-forecasts with a vintage; phase bin differs from final-data bin in 26.9% of rows; vintages 2023-09-23..2026-11-04 (102)
+  h=1 2023-24 vintage-phase (n=1530): unadjusted   3.4%   2.4%   6.6%  15.1% (swing 12.7, cov 92.7%) -> scheduled   1.5%   0.2%   0.7%   1.9% (swing  1.7, cov 99.0%)  reduction 86%  toward: False
+  h=1 2024-25 vintage-phase (n=1377): unadjusted   1.8%   4.1%  17.7%  45.5% (swing 43.8, cov 83.1%) -> scheduled   1.4%   2.7%   8.1%  19.3% (swing 17.9, cov 92.3%)  reduction 59%  toward: True
+  h=1 2025-26 vintage-phase (n=1581): unadjusted   1.8%   4.2%   6.0%  21.1% (swing 19.3, cov 91.3%) -> scheduled   1.8%   2.2%   3.5%   2.3% (swing  1.7, cov 97.7%)  reduction 91%  toward: True
+  h=3 2023-24 vintage-phase (n=1526): unadjusted   6.5%   4.4%   9.9%  22.0% (swing 17.5, cov 88.8%) -> scheduled   1.9%   0.8%   0.7%   0.6% (swing  1.3, cov 99.1%)  reduction 93%  toward: True
+  h=3 2024-25 vintage-phase (n=1377): unadjusted   1.6%   8.1%  30.6%  52.9% (swing 51.3, cov 78.4%) -> scheduled   1.2%   6.1%  14.5%   6.4% (swing 13.3, cov 94.5%)  reduction 74%  toward: True
+  h=3 2025-26 vintage-phase (n=1479): unadjusted   2.8%   4.4%  13.7%  29.7% (swing 26.9, cov 87.7%) -> scheduled   2.4%   1.5%   6.0%   0.9% (swing  5.0, cov 97.8%)  reduction 81%  toward: True
+  FS-V: KILL (2/3 seasons at h=1, 27% bins changed)
+FS-R: rolling 52-week relearn (only forecasts whose target week had ended by the forecast date), vs fixed 2022-23 multipliers
+  h=1 2023-24 rolling: unadjusted   5.7%   1.4%   5.2%  15.3% (swing 13.9, cov 92.7%) -> scheduled   8.7%   3.0%   5.2%   8.5% (swing  5.7, cov 93.9%)  reduction 59%  toward: True
+     fixed-multiplier coverage 98.9% vs rolling 93.9% -> closer
+  h=1 2024-25 rolling: unadjusted   1.8%   2.9%  11.2%  47.3% (swing 45.5, cov 83.1%) -> scheduled   3.4%   7.6%  10.7%  15.4% (swing 11.9, cov 91.0%)  reduction 74%  toward: True
+     fixed-multiplier coverage 92.4% vs rolling 91.0% -> not closer
+  h=1 2025-26 rolling: unadjusted   3.2%   4.2%   2.2%  20.6% (swing 18.4, cov 91.3%) -> scheduled   6.9%   6.1%   1.7%   1.2% (swing  5.7, cov 95.8%)  reduction 69%  toward: True
+     fixed-multiplier coverage 97.6% vs rolling 95.8% -> closer
+  FS-R: PASS (2/3 seasons)
+  h=3 2023-24 rolling: unadjusted   9.2%   2.8%   9.8%  21.7% (swing 18.9, cov 88.8%) -> scheduled  17.7%   7.5%   5.9%  11.4% (swing 11.7, cov 89.8%)  reduction 38%  toward: True
+     fixed-multiplier coverage 99.0% vs rolling 89.8% -> not closer
+  h=3 2024-25 rolling: unadjusted   2.3%   8.2%  19.3%  54.4% (swing 52.1, cov 78.4%) -> scheduled   3.4%   8.2%  14.4%  25.1% (swing 21.7, cov 87.4%)  reduction 58%  toward: True
+     fixed-multiplier coverage 94.5% vs rolling 87.4% -> not closer
+  h=3 2025-26 rolling: unadjusted   2.1%   4.9%   7.1%  31.6% (swing 29.5, cov 87.7%) -> scheduled   6.5%   1.5%   2.0%   0.9% (swing  5.6, cov 97.2%)  reduction 81%  toward: True
+     fixed-multiplier coverage 98.6% vs rolling 97.2% -> closer

@@ -1,0 +1,5 @@
+COVID cases h=1 (test n=3290): published swing 11.2 cov 90.4% | P: swing 6.2 (+45%) cov 95.2% eta=0.1 | PI: swing 6.4 (+43%) cov 95.3% eta=0.1 | ARD: swing 4.7 (+59%) cov 96.3% eta=0.1 | schedule: swing 5.5 (+51%) cov 95.4% | schedule+P: swing 4.3 (+62%) cov 95.9% eta=0.1
+COVID cases h=4 (test n=3290): published swing 14.2 cov 90.2% | P: swing 3.5 (+75%) cov 98.0% eta=0.1 | PI: swing 3.1 (+78%) cov 98.2% eta=0.1 | ARD: swing 1.8 (+87%) cov 98.4% eta=0.1 | schedule: swing 0.6 (+96%) cov 99.5% | schedule+P: swing 0.5 (+96%) cov 99.5% eta=0.02
+flu hosp h=1 (test n=4488): published swing 23.9 cov 89.3% | P: swing 18.4 (+23%) cov 93.6% eta=0.1 | PI: swing 18.1 (+24%) cov 93.7% eta=0.1 | ARD: swing 11.4 (+52%) cov 95.9% eta=0.1 | schedule: swing 6.8 (+72%) cov 96.5% | schedule+P: swing 6.7 (+72%) cov 96.3% eta=0.02
+flu hosp h=3 (test n=4382): published swing 31.2 cov 85.2% | P: swing 22.4 (+28%) cov 91.4% eta=0.1 | PI: swing 22.2 (+29%) cov 91.5% eta=0.1 | ARD: swing 14.0 (+55%) cov 94.8% eta=0.1 | schedule: swing 1.6 (+95%) cov 97.5% | schedule+P: swing 1.1 (+96%) cov 97.1% eta=0.02
+CP-1 KILL  CP-2 PASS  CP-3 PASS  CP-4 KILL

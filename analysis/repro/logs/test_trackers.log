@@ -1,0 +1,5 @@
+test 1 (delay bookkeeping): ok [1.    1.    1.095 1.09  1.185 1.18  1.175 1.27 ]
+test 2 (pinned coverage): ok, coverage 0.949
+test 3a (response delay): ok, first rise 9 weeks after the step (horizon 4)
+test 3b (horizon lemma): ok, deviation amplitude 0.825 vs |H_h| 0.826
+all tracker tests passed
