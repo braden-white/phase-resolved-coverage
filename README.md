@@ -4,7 +4,7 @@
 
 Online calibration guarantees that a forecaster's prediction intervals achieve their nominal coverage in the long run for any sequence of outcomes (Dawid, 1982; Foster & Vohra, 1998; Gibbs & Candès, 2021). However, this guarantee is about the average. This project is about what it leaves open: *when* the misses occur. I show that they are not scattered at random but concentrated in phase with whatever cycles the forecaster cannot follow, that the size and timing of that concentration follow from a single parameter, and that the pattern is present, large, and correctable on six years of public epidemic forecasts.
 
-As a note, I am still writing a corresponding paper and working on some separate results that extend this work. This repo was originally for myself, then I tried connecting it with my paper, then later took my paper out of the picture, so it is a bit messy and there may be some missing files/dropped references that I missed when cleaning it up. I apologize for any confusion this may cause!
+A manuscript is in preparation and will be added here when complete; the sealed pre-registration of a companion project extending this work is withheld (see §4).
 
 ## 1. The result
 
@@ -32,7 +32,7 @@ I tested the law on the COVID-19 Forecast Hub ensemble (Cramer et al., 2022) and
 
 ## 3. Method
 
-Every quantitative prediction was pre-registered with an explicit kill criterion before contact with the data it concerns; the sealed files, with their dates and SHA-256 hashes, are in [`prereg/`](prereg/). Of twenty-one predictions, **nine failed and are reported as failures**, including one target (COVID-19 deaths) on which the law is not resolvable from forecast-time information and two thresholds missed by less than a point. The complete scorecard is in [`RESULTS.md`](RESULTS.md). A single command, [`analysis/repro/run_all.py`](analysis/repro/run_all.py), re-executes every analysis against the public data and checks each verdict against the sealed record; the most recent full run reproduced 21 of 21.
+Every quantitative prediction was pre-registered with an explicit kill criterion before contact with the data it concerns; the sealed files, with their dates and SHA-256 hashes, are in [`prereg/`](prereg/). Of twenty-one predictions, **eight failed and are reported as failures**, including one target (COVID-19 deaths) on which the law is not resolvable from forecast-time information and two thresholds missed by less than a point. The complete scorecard is in [`RESULTS.md`](RESULTS.md). A single command, [`analysis/repro/run_all.py`](analysis/repro/run_all.py), re-executes every analysis against the public data and checks each verdict against the sealed record; the most recent full run reproduced 21 of 21.
 
 ## 4. Scope
 
