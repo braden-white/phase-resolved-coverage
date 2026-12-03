@@ -20,7 +20,7 @@ abstract: >-
   20-38% while they grew, the swing rising with horizon. A per-phase width
   multiplier learned on one season removed 60-96% of the swing in later seasons;
   reactive conformal trackers at matched coverage did not. All predictions were
-  pre-registered with kill criteria; nine of twenty-one failed and are reported.
+  pre-registered with kill criteria; eight of twenty-one failed and are reported.
 keywords:
   - calibration
   - conformal prediction
